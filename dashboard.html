@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>SpicePot Dashboard</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<div class="header">SpicePot Operations Dashboard</div>
+
+<!-- FILTERS -->
+<div class="filters">
+<select id="cityFilter" onchange="applyFilters()">
+<option value="All">All Cities</option>
+<option value="Chennai">Chennai</option>
+<option value="Bangalore">Bangalore</option>
+</select>
+
+<select id="categoryFilter" onchange="applyFilters()">
+<option value="All">All Categories</option>
+<option value="Main">Main</option>
+<option value="Dessert">Dessert</option>
+</select>
+
+<select id="orderFilter" onchange="applyFilters()">
+<option value="All">All Orders</option>
+<option value="Delivery">Delivery</option>
+<option value="Dine-In">Dine-In</option>
+</select>
+</div>
+
+<!-- KPI -->
+<div class="kpi-container">
+<div class="card" id="revenue"></div>
+<div class="card" id="rating"></div>
+<div class="card" id="delivery"></div>
+</div>
+
+<!-- CHARTS -->
+<div class="charts">
+<canvas id="barChart"></canvas>
+<canvas id="pieChart"></canvas>
+<canvas id="lineChart"></canvas>
+</div>
+
+<!-- MENU -->
+<h3>Menu Performance</h3>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Category</th>
+<th>Revenue</th>
+<th>Contribution %</th>
+</tr>
+</thead>
+<tbody id="menuTable"></tbody>
+</table>
+
+<!-- DELIVERY -->
+<h3>Delivery Performance</h3>
+<table>
+<thead>
+<tr>
+<th>Order</th>
+<th>City</th>
+<th>Prep</th>
+<th>Delivery</th>
+<th>Total</th>
+<th>Rating</th>
+</tr>
+</thead>
+<tbody id="deliveryTable"></tbody>
+</table>
+
+<a href="story.html"><button>View Story</button></a>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>

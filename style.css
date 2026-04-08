@@ -1,0 +1,207 @@
+/* ===== GLOBAL ===== */
+body {
+    font-family: "Palatino Linotype", serif;
+    margin: 0;
+    background: #eef1f5;
+    color: #2c3e50;
+}
+
+/* ===== HEADER ===== */
+.header {
+    background: linear-gradient(90deg, #8B0000, #c0392b);
+    color: white;
+    padding: 20px;
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+/* ===== FILTER ===== */
+.filters {
+    padding: 15px 20px;
+}
+
+.filters select {
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+/* ===== KPI CARDS ===== */
+.kpi-container {
+    display: flex;
+    gap: 25px;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    min-width: 220px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+/* ===== CHART SECTION ===== */
+.charts {
+    display: flex;
+    gap: 25px;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+/* Chart Cards */
+canvas {
+    background: white;
+    padding: 15px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    width: 320px !important;
+    height: 260px !important;
+}
+
+/* ===== SECTION TITLES ===== */
+h3 {
+    margin-left: 20px;
+    margin-top: 30px;
+    color: #8B0000;
+}
+
+/* ===== TABLE ===== */
+table {
+    border-collapse: collapse;
+    width: 85%;
+    margin: 20px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+/* Header Row */
+th {
+    background: linear-gradient(to right, #8B0000, #b22222);
+    color: white;
+    padding: 12px;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+/* Data Cells */
+td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+
+/* Row Hover */
+tr:hover {
+    background: #f9f9f9;
+}
+
+/* ===== CONDITIONAL COLORS ===== */
+.red {
+    color: #e74c3c;
+    font-weight: bold;
+}
+
+.orange {
+    color: #f39c12;
+    font-weight: bold;
+}
+
+.green {
+    color: #27ae60;
+    font-weight: bold;
+}
+
+/* ===== STORY PAGE ===== */
+.story {
+    padding: 20px;
+}
+
+.scene {
+    background: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.scene:hover {
+    transform: scale(1.02);
+}
+
+.scene h2 {
+    color: #8B0000;
+}
+
+/* ===== LOGIN PAGE ===== */
+.login-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-box {
+    background: white;
+    padding: 40px;
+    border-radius: 14px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.login-box input {
+    display: block;
+    width: 260px;
+    padding: 10px;
+    margin: 12px auto;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.login-box button {
+    padding: 10px 25px;
+    background: #8B0000;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.login-box button:hover {
+    background: #c0392b;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+
+    .charts {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    canvas {
+        width: 90% !important;
+    }
+
+    .kpi-container {
+        flex-direction: column;
+    }
+
+    table {
+        width: 95%;
+    }
+}
